@@ -1,0 +1,25 @@
+/* 🟦 To Do Card Background */
+.bg-todo {
+    background-color: #e6f2ff; /* light blue */
+  }
+  
+  /* 🟦 To Do List Items */
+  .todo-item {
+    background-color: #cfe2ff;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
+  
+  /* 🟥 Completed Card Background */
+  .bg-completed {
+    background-color: #f8e6e6; /* light maroon/pink */
+  }
+  
+  /* 🟥 Completed List Items */
+  .completed-item {
+    background-color: #e6b8b8;
+    border: none;
+    border-radius: 10px;
+    margin-bottom: 8px;
+  }
